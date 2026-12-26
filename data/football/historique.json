@@ -327081,5 +327081,4578 @@
         }
       }
     ]
+  },
+  {
+    "date": "21/12/2026 07:41",
+    "matchs_traites": 1,
+    "matchs_total": 1,
+    "games": [
+      {
+        "champ_name": "Angleterre. Premier League",
+        "league_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/12763.png\">",
+        "match": {
+          "game_id": 777070898,
+          "h2h_id": "6a3512cd5e99bd05c63e9991",
+          "stage_id": "6a34c3a75e99bd05c63e703a",
+          "start_ts": 1797883200,
+          "tournament_stage": "Tour 16",
+          "location": "Stamford Bridge (Londres)",
+          "location_country": "Angleterre",
+          "weather": {
+            "temperature": "+9°C",
+            "description": "Ciel couvert",
+            "wind": "Vent ONO, m/sec",
+            "pressure": "Pression, mmHg",
+            "humidity": "Humidité, %",
+            "precipitation_chance": "Précipitation, %"
+          },
+          "team1": {
+            "name": "Chelsea",
+            "logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">"
+          },
+          "team2": {
+            "name": "Aston Villa",
+            "logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">"
+          }
+        },
+        "odds": [
+          {
+            "group_id": 1,
+            "group_name": "1N2",
+            "odds": [
+              {
+                "type_id": 1,
+                "type_name": "Equipe1",
+                "cf": 2.135,
+                "parameter": null
+              },
+              {
+                "type_id": 2,
+                "type_name": "Nul",
+                "cf": 3.96,
+                "parameter": null
+              },
+              {
+                "type_id": 3,
+                "type_name": "Equipe2",
+                "cf": 3.395,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 5557,
+            "group_name": "1N2 2up",
+            "odds": [
+              {
+                "type_id": 16684,
+                "type_name": "Equipe1",
+                "cf": 2.035,
+                "parameter": null
+              },
+              {
+                "type_id": 16685,
+                "type_name": "Nul",
+                "cf": 3.96,
+                "parameter": null
+              },
+              {
+                "type_id": 16686,
+                "type_name": "Equipe2",
+                "cf": 3.235,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 2,
+            "group_name": "Double Chance",
+            "odds": [
+              {
+                "type_id": 4,
+                "type_name": "1X",
+                "cf": 1.368,
+                "parameter": null
+              },
+              {
+                "type_id": 5,
+                "type_name": "12",
+                "cf": 1.293,
+                "parameter": null
+              },
+              {
+                "type_id": 6,
+                "type_name": "2X",
+                "cf": 1.795,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 21,
+            "group_name": "Les deux équipes marquent",
+            "odds": [
+              {
+                "type_id": 180,
+                "type_name": "Oui",
+                "cf": 1.45,
+                "parameter": null
+              },
+              {
+                "type_id": 11273,
+                "type_name": "2 buts - Oui",
+                "cf": 3.51,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 181,
+                "type_name": "Non",
+                "cf": 2.591,
+                "parameter": null
+              },
+              {
+                "type_id": 11274,
+                "type_name": "2 buts - Non",
+                "cf": 1.263,
+                "parameter": 2.0
+              }
+            ]
+          },
+          {
+            "group_id": 4,
+            "group_name": "Total buts",
+            "odds": [
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 1.001,
+                "parameter": 0.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 1.021,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 1.15,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 1.215,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 1.529,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 1.84,
+                "parameter": 3.0
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 2.36,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 3.28,
+                "parameter": 4.0
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 3.8,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 6.19,
+                "parameter": 5.0
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 6.63,
+                "parameter": 5.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 8.7,
+                "parameter": 6.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 9.85,
+                "parameter": 7.5
+              },
+              {
+                "type_id": 9,
+                "type_name": "Plus de",
+                "cf": 11.6,
+                "parameter": 8.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 11.6,
+                "parameter": 0.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 9.95,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 4.915,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 4.135,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 2.497,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 2.014,
+                "parameter": 3.0
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.69,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.363,
+                "parameter": 4.0
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.267,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.111,
+                "parameter": 5.0
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.089,
+                "parameter": 5.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.041,
+                "parameter": 6.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.021,
+                "parameter": 7.5
+              },
+              {
+                "type_id": 10,
+                "type_name": "Moins de",
+                "cf": 1.001,
+                "parameter": 8.5
+              }
+            ]
+          },
+          {
+            "group_id": 3,
+            "group_name": "Handicap",
+            "odds": [
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 6.6,
+                "parameter": -2.5
+              },
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 6.03,
+                "parameter": -2.0
+              },
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 3.56,
+                "parameter": -1.5
+              },
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 2.894,
+                "parameter": -1.0
+              },
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 1.619,
+                "parameter": null
+              },
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 1.143,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 7,
+                "type_name": "Handicap 1",
+                "cf": 1.09,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 1.071,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 1.099,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 1.278,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 1.429,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 2.514,
+                "parameter": null
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 5.41,
+                "parameter": -1.0
+              },
+              {
+                "type_id": 8,
+                "type_name": "Handicap 2",
+                "cf": 5.96,
+                "parameter": -1.5
+              }
+            ]
+          },
+          {
+            "group_id": 5,
+            "group_name": "Total domicile",
+            "odds": [
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 1.101,
+                "parameter": 0.5
+              },
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 1.22,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 1.727,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 2.375,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 3.08,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 5.35,
+                "parameter": 3.0
+              },
+              {
+                "type_id": 11,
+                "type_name": "+",
+                "cf": 6,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 5.5,
+                "parameter": 0.5
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 4.25,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 2.13,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 1.58,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 1.35,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 1.124,
+                "parameter": 3.0
+              },
+              {
+                "type_id": 12,
+                "type_name": "-",
+                "cf": 1.092,
+                "parameter": 3.5
+              }
+            ]
+          },
+          {
+            "group_id": 6,
+            "group_name": "Total extérieur",
+            "odds": [
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 1.22,
+                "parameter": 0.5
+              },
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 1.48,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 2.2,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 3.74,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 4.6,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 8.7,
+                "parameter": 3.0
+              },
+              {
+                "type_id": 13,
+                "type_name": "+",
+                "cf": 9.1,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 3.5,
+                "parameter": 0.5
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 2.64,
+                "parameter": 1.0
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 1.68,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 1.27,
+                "parameter": 2.0
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 1.178,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 1.039,
+                "parameter": 3.0
+              },
+              {
+                "type_id": 14,
+                "type_name": "-",
+                "cf": 1.028,
+                "parameter": 3.5
+              }
+            ]
+          },
+          {
+            "group_id": 29,
+            "group_name": "Equipe1 + Total",
+            "odds": [
+              {
+                "type_id": 196,
+                "type_name": "Equipe1 & Moins de",
+                "cf": 9.5,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 197,
+                "type_name": "Equipe1 & Plus de",
+                "cf": 2.29,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 198,
+                "type_name": "1X & Moins de",
+                "cf": 6.8,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 199,
+                "type_name": "1X & Plus de",
+                "cf": 1.57,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 196,
+                "type_name": "Equipe1 & Moins de",
+                "cf": 6,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 197,
+                "type_name": "Equipe1 & Plus de",
+                "cf": 2.69,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 198,
+                "type_name": "1X & Moins de",
+                "cf": 3.1,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 199,
+                "type_name": "1X & Plus de",
+                "cf": 2.12,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 196,
+                "type_name": "Equipe1 & Moins de",
+                "cf": 3.34,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 197,
+                "type_name": "Equipe1 & Plus de",
+                "cf": 4.2,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 198,
+                "type_name": "1X & Moins de",
+                "cf": 2.21,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 199,
+                "type_name": "1X & Plus de",
+                "cf": 2.93,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 196,
+                "type_name": "Equipe1 & Moins de",
+                "cf": 2.69,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 197,
+                "type_name": "Equipe1 & Plus de",
+                "cf": 6.05,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 198,
+                "type_name": "1X & Moins de",
+                "cf": 1.68,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 199,
+                "type_name": "1X & Plus de",
+                "cf": 5.25,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 196,
+                "type_name": "Equipe1 & Moins de",
+                "cf": 2.3,
+                "parameter": 5.5
+              },
+              {
+                "type_id": 206,
+                "type_name": "Equipe1 & Moins de - Non",
+                "cf": 1.024,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 207,
+                "type_name": "Equipe1 & Plus de - Non",
+                "cf": 1.55,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 208,
+                "type_name": "1X & Moins de - Non",
+                "cf": 1.07,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 209,
+                "type_name": "1X & Plus de - Non",
+                "cf": 2.25,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 206,
+                "type_name": "Equipe1 & Moins de - Non",
+                "cf": 1.093,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 207,
+                "type_name": "Equipe1 & Plus de - Non",
+                "cf": 1.41,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 208,
+                "type_name": "1X & Moins de - Non",
+                "cf": 1.32,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 209,
+                "type_name": "1X & Plus de - Non",
+                "cf": 1.64,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 206,
+                "type_name": "Equipe1 & Moins de - Non",
+                "cf": 1.28,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 207,
+                "type_name": "Equipe1 & Plus de - Non",
+                "cf": 1.188,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 208,
+                "type_name": "1X & Moins de - Non",
+                "cf": 1.59,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 209,
+                "type_name": "1X & Plus de - Non",
+                "cf": 1.35,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 206,
+                "type_name": "Equipe1 & Moins de - Non",
+                "cf": 1.41,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 207,
+                "type_name": "Equipe1 & Plus de - Non",
+                "cf": 1.092,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 208,
+                "type_name": "1X & Moins de - Non",
+                "cf": 2.06,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 209,
+                "type_name": "1X & Plus de - Non",
+                "cf": 1.123,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 206,
+                "type_name": "Equipe1 & Moins de - Non",
+                "cf": 1.56,
+                "parameter": 5.5
+              }
+            ]
+          },
+          {
+            "group_id": 26,
+            "group_name": "Equipe2 + Total",
+            "odds": [
+              {
+                "type_id": 191,
+                "type_name": "Equipe2 & Moins de",
+                "cf": 11.5,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 192,
+                "type_name": "Equipe2 & Plus de",
+                "cf": 3.64,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 193,
+                "type_name": "2X & Moins de",
+                "cf": 7.8,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 194,
+                "type_name": "2X & Plus de",
+                "cf": 2.08,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 191,
+                "type_name": "Equipe2 & Moins de",
+                "cf": 8.1,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 192,
+                "type_name": "Equipe2 & Plus de",
+                "cf": 4.25,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 193,
+                "type_name": "2X & Moins de",
+                "cf": 3.55,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 194,
+                "type_name": "2X & Plus de",
+                "cf": 2.98,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 191,
+                "type_name": "Equipe2 & Moins de",
+                "cf": 4.7,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 192,
+                "type_name": "Equipe2 & Plus de",
+                "cf": 6.8,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 193,
+                "type_name": "2X & Moins de",
+                "cf": 2.72,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 194,
+                "type_name": "2X & Plus de",
+                "cf": 4.1,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 191,
+                "type_name": "Equipe2 & Moins de",
+                "cf": 3.92,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 192,
+                "type_name": "Equipe2 & Plus de",
+                "cf": 9.2,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 193,
+                "type_name": "2X & Moins de",
+                "cf": 2.09,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 194,
+                "type_name": "2X & Plus de",
+                "cf": 7.5,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 191,
+                "type_name": "Equipe2 & Moins de",
+                "cf": 3.5,
+                "parameter": 5.5
+              },
+              {
+                "type_id": 211,
+                "type_name": "Equipe2 & Moins de - Non",
+                "cf": 1.006,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 212,
+                "type_name": "Equipe2 & Plus de - Non",
+                "cf": 1.24,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 213,
+                "type_name": "2X & Moins de - Non",
+                "cf": 1.05,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 214,
+                "type_name": "2X & Plus de - Non",
+                "cf": 1.666,
+                "parameter": 1.5
+              },
+              {
+                "type_id": 211,
+                "type_name": "Equipe2 & Moins de - Non",
+                "cf": 1.044,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 212,
+                "type_name": "Equipe2 & Plus de - Non",
+                "cf": 1.184,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 213,
+                "type_name": "2X & Moins de - Non",
+                "cf": 1.25,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 214,
+                "type_name": "2X & Plus de - Non",
+                "cf": 1.34,
+                "parameter": 2.5
+              },
+              {
+                "type_id": 211,
+                "type_name": "Equipe2 & Moins de - Non",
+                "cf": 1.151,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 212,
+                "type_name": "Equipe2 & Plus de - Non",
+                "cf": 1.07,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 213,
+                "type_name": "2X & Moins de - Non",
+                "cf": 1.4,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 214,
+                "type_name": "2X & Plus de - Non",
+                "cf": 1.195,
+                "parameter": 3.5
+              },
+              {
+                "type_id": 211,
+                "type_name": "Equipe2 & Moins de - Non",
+                "cf": 1.21,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 212,
+                "type_name": "Equipe2 & Plus de - Non",
+                "cf": 1.028,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 213,
+                "type_name": "2X & Moins de - Non",
+                "cf": 1.66,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 214,
+                "type_name": "2X & Plus de - Non",
+                "cf": 1.055,
+                "parameter": 4.5
+              },
+              {
+                "type_id": 211,
+                "type_name": "Equipe2 & Moins de - Non",
+                "cf": 1.27,
+                "parameter": 5.5
+              }
+            ]
+          },
+          {
+            "group_id": 22,
+            "group_name": "Total pair",
+            "odds": [
+              {
+                "type_id": 182,
+                "type_name": "Oui",
+                "cf": 1.83,
+                "parameter": null
+              },
+              {
+                "type_id": 183,
+                "type_name": "Non",
+                "cf": 1.87,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 42,
+            "group_name": "But dans chaque mi-temps",
+            "odds": [
+              {
+                "type_id": 478,
+                "type_name": "Oui",
+                "cf": 1.49,
+                "parameter": null
+              },
+              {
+                "type_id": 479,
+                "type_name": "Non",
+                "cf": 2.44,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 58,
+            "group_name": "Equipe1 gagne au moins une mi-temps",
+            "odds": [
+              {
+                "type_id": 504,
+                "type_name": "Oui",
+                "cf": 1.52,
+                "parameter": null
+              },
+              {
+                "type_id": 505,
+                "type_name": "Non",
+                "cf": 2.36,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 59,
+            "group_name": "Equipe2 gagne au moins une mi-temps",
+            "odds": [
+              {
+                "type_id": 506,
+                "type_name": "Oui",
+                "cf": 2,
+                "parameter": null
+              },
+              {
+                "type_id": 507,
+                "type_name": "Non",
+                "cf": 1.72,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 62,
+            "group_name": "Nul au moins une mi-temps",
+            "odds": [
+              {
+                "type_id": 516,
+                "type_name": "Oui",
+                "cf": 1.6,
+                "parameter": null
+              },
+              {
+                "type_id": 517,
+                "type_name": "Non",
+                "cf": 2.19,
+                "parameter": null
+              }
+            ]
+          },
+          {
+            "group_id": 66,
+            "group_name": "Penalty accordé",
+            "odds": [
+              {
+                "type_id": 518,
+                "type_name": "Oui",
+                "cf": 3.455,
+                "parameter": null
+              },
+              {
+                "type_id": 519,
+                "type_name": "Non",
+                "cf": 1.208,
+                "parameter": null
+              }
+            ]
+          }
+        ],
+        "classification": [
+          {
+            "#": "1",
+            "Equipe": "Arsenal",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/08a25897e35d75d7261a8095b9599aad.png\">",
+            "MJ": "16",
+            "W": "11",
+            "L": "1",
+            "T": "4",
+            "B": "28:14",
+            "Pts": "37",
+            "Formulaire": [
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "2",
+              "1",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "2",
+            "Equipe": "Manchester City",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/57060f6368da70fbdfff37cb4b0280a5.png\">",
+            "MJ": "16",
+            "W": "9",
+            "L": "3",
+            "T": "4",
+            "B": "32:21",
+            "Pts": "31",
+            "Formulaire": [
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "3",
+            "Equipe": "Brighton & Hove Albion",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2026.png\">",
+            "MJ": "16",
+            "W": "9",
+            "L": "4",
+            "T": "3",
+            "B": "32:11",
+            "Pts": "30",
+            "Formulaire": [
+              "1",
+              "1",
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "4",
+            "Equipe": "Liverpool",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/d3916206204ffc91b0471ff9484066d6.png\">",
+            "MJ": "16",
+            "W": "8",
+            "L": "3",
+            "T": "5",
+            "B": "23:16",
+            "Pts": "29",
+            "Formulaire": [
+              "3",
+              "1",
+              "1",
+              "2",
+              "1",
+              "3",
+              "2",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "5",
+            "Equipe": "Leeds United",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/8dafff7a4bc7ae83eb47335fae1bd0e9.png\">",
+            "MJ": "16",
+            "W": "7",
+            "L": "3",
+            "T": "6",
+            "B": "22:12",
+            "Pts": "27",
+            "Formulaire": [
+              "3",
+              "1",
+              "1",
+              "1",
+              "3",
+              "1",
+              "2",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "6",
+            "Equipe": "Brentford",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/d39e5e934e338e9802b4cbe851da4359.png\">",
+            "MJ": "16",
+            "W": "6",
+            "L": "3",
+            "T": "7",
+            "B": "29:17",
+            "Pts": "25",
+            "Formulaire": [
+              "1",
+              "3",
+              "1",
+              "1",
+              "2",
+              "2",
+              "1",
+              "3",
+              "0"
+            ]
+          },
+          {
+            "#": "7",
+            "Equipe": "Newcastle United",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/0bf42d98b2c9de5d475be0b765ddb81a.png\">",
+            "MJ": "16",
+            "W": "7",
+            "L": "5",
+            "T": "4",
+            "B": "25:21",
+            "Pts": "25",
+            "Formulaire": [
+              "3",
+              "2",
+              "2",
+              "1",
+              "1",
+              "3",
+              "1",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "8",
+            "Equipe": "Hull City",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/715c2f5d95d5a5a03bdb4d4e11bbd696.png\">",
+            "MJ": "16",
+            "W": "6",
+            "L": "4",
+            "T": "6",
+            "B": "22:16",
+            "Pts": "24",
+            "Formulaire": [
+              "2",
+              "3",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "3",
+              "0"
+            ]
+          },
+          {
+            "#": "9",
+            "Equipe": "Chelsea",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+            "MJ": "15",
+            "W": "7",
+            "L": "6",
+            "T": "2",
+            "B": "30:27",
+            "Pts": "23",
+            "Formulaire": [
+              "3",
+              "1",
+              "3",
+              "3",
+              "3",
+              "1",
+              "1",
+              "2",
+              "0"
+            ]
+          },
+          {
+            "#": "10",
+            "Equipe": "Bournemouth",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/75a114bd51430104bf8ea357f7ce003e.png\">",
+            "MJ": "16",
+            "W": "6",
+            "L": "5",
+            "T": "5",
+            "B": "22:22",
+            "Pts": "23",
+            "Formulaire": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "2",
+              "3",
+              "3",
+              "2",
+              "0"
+            ]
+          },
+          {
+            "#": "11",
+            "Equipe": "Aston Villa",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+            "MJ": "15",
+            "W": "5",
+            "L": "3",
+            "T": "7",
+            "B": "27:23",
+            "Pts": "22",
+            "Formulaire": [
+              "1",
+              "2",
+              "2",
+              "2",
+              "2",
+              "1",
+              "2",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "12",
+            "Equipe": "Tottenham Hotspur",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/f43494e928135fba48f87940577011ef.png\">",
+            "MJ": "16",
+            "W": "5",
+            "L": "6",
+            "T": "5",
+            "B": "17:17",
+            "Pts": "20",
+            "Formulaire": [
+              "1",
+              "3",
+              "1",
+              "1",
+              "2",
+              "2",
+              "3",
+              "3",
+              "0"
+            ]
+          },
+          {
+            "#": "13",
+            "Equipe": "Nottingham Forest",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/449f7ee435140e62e75fb7268da87d8e.png\">",
+            "MJ": "16",
+            "W": "4",
+            "L": "6",
+            "T": "6",
+            "B": "17:21",
+            "Pts": "18",
+            "Formulaire": [
+              "3",
+              "1",
+              "3",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1",
+              "0"
+            ]
+          },
+          {
+            "#": "14",
+            "Equipe": "Everton",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1992.png\">",
+            "MJ": "16",
+            "W": "4",
+            "L": "6",
+            "T": "6",
+            "B": "18:23",
+            "Pts": "18",
+            "Formulaire": [
+              "1",
+              "1",
+              "3",
+              "2",
+              "3",
+              "2",
+              "3",
+              "3",
+              "0"
+            ]
+          },
+          {
+            "#": "15",
+            "Equipe": "Coventry City",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2074.png\">",
+            "MJ": "16",
+            "W": "5",
+            "L": "10",
+            "T": "1",
+            "B": "17:34",
+            "Pts": "16",
+            "Formulaire": [
+              "1",
+              "3",
+              "1",
+              "3",
+              "1",
+              "3",
+              "3",
+              "2",
+              "0"
+            ]
+          },
+          {
+            "#": "16",
+            "Equipe": "Sunderland",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2004.png\">",
+            "MJ": "16",
+            "W": "3",
+            "L": "8",
+            "T": "5",
+            "B": "14:25",
+            "Pts": "14",
+            "Formulaire": [
+              "3",
+              "1",
+              "2",
+              "3",
+              "3",
+              "1",
+              "2",
+              "2",
+              "0"
+            ]
+          },
+          {
+            "#": "17",
+            "Equipe": "Fulham",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1986.png\">",
+            "MJ": "16",
+            "W": "2",
+            "L": "7",
+            "T": "7",
+            "B": "15:23",
+            "Pts": "13",
+            "Formulaire": [
+              "2",
+              "2",
+              "2",
+              "3",
+              "2",
+              "2",
+              "3",
+              "3",
+              "0"
+            ]
+          },
+          {
+            "#": "18",
+            "Equipe": "Crystal Palace",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2020.png\">",
+            "MJ": "16",
+            "W": "3",
+            "L": "10",
+            "T": "3",
+            "B": "22:38",
+            "Pts": "12",
+            "Formulaire": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "2",
+              "0"
+            ]
+          },
+          {
+            "#": "19",
+            "Equipe": "Ipswich Town",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2050.png\">",
+            "MJ": "16",
+            "W": "3",
+            "L": "10",
+            "T": "3",
+            "B": "18:35",
+            "Pts": "12",
+            "Formulaire": [
+              "2",
+              "3",
+              "3",
+              "2",
+              "3",
+              "3",
+              "3",
+              "3",
+              "0"
+            ]
+          },
+          {
+            "#": "20",
+            "Equipe": "Manchester United",
+            "Logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1996.png\">",
+            "MJ": "16",
+            "W": "2",
+            "L": "9",
+            "T": "5",
+            "B": "21:35",
+            "Pts": "11",
+            "Formulaire": [
+              "3",
+              "2",
+              "3",
+              "3",
+              "3",
+              "1",
+              "3",
+              "3",
+              "0"
+            ]
+          }
+        ],
+        "h2h": {
+          "h2h_id": "6a3512cd5e99bd05c63e9991",
+          "team1": "Chelsea",
+          "team2": "Aston Villa",
+          "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+          "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+          "confrontations": [
+            {
+              "id": "685660a29930a40b3c253d92",
+              "text": "Aston Villa 1-4 Chelsea (04/03/2026) [ID: 685660a29930a40b3c253d92]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "0.78",
+                    "score2": "3.6"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "43%",
+                    "score2": "57%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "9",
+                    "score2": "15"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "4",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "4",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "3",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "86",
+                    "score2": "91",
+                    "totalDo1": 371,
+                    "totalCanDo1": 431,
+                    "totalDo2": 515,
+                    "totalCanDo2": 565
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "3",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "0.54",
+                    "score2": "4.09"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "4",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "1",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "6",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "3",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "17",
+                    "score2": "34"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "9",
+                    "score2": "10"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "56",
+                    "score2": "46",
+                    "totalDo1": 18,
+                    "totalCanDo1": 32,
+                    "totalDo2": 13,
+                    "totalCanDo2": 28
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "78",
+                    "score2": "82",
+                    "totalDo1": 83,
+                    "totalCanDo1": 106,
+                    "totalDo2": 76,
+                    "totalCanDo2": 93
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "9",
+                    "score2": "16",
+                    "totalDo1": 1,
+                    "totalCanDo1": 11,
+                    "totalDo2": 3,
+                    "totalCanDo2": 19
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "1.03",
+                    "score2": "2.29"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "16",
+                    "score2": "20"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "10",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "73",
+                    "score2": "40",
+                    "totalDo1": 8,
+                    "totalCanDo1": 11,
+                    "totalDo2": 6,
+                    "totalCanDo2": 15
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "29",
+                    "score2": "37"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "14",
+                    "score2": "15"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "7",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "4",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "4.09",
+                    "score2": "0.54"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0.09",
+                    "score2": "-0.46"
+                  },
+                  {
+                    "title": "Poteaux et barres transversales",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "3",
+                    "score2": "6"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "1",
+                    "score2": "4"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "685660a19930a40b3c24ff44",
+              "text": "Chelsea 1-2 Aston Villa (27/12/2025) [ID: 685660a19930a40b3c24ff44]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "2.15",
+                    "score2": "1.19"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "63%",
+                    "score2": "37%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "14",
+                    "score2": "11"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "3",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "2",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "6",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "89",
+                    "score2": "80",
+                    "totalDo1": 469,
+                    "totalCanDo1": 528,
+                    "totalDo2": 257,
+                    "totalCanDo2": 321
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "5",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "1.43",
+                    "score2": "2.95"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "4",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "7",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "8",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "6",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "42",
+                    "score2": "19"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "8",
+                    "score2": "16"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "62",
+                    "score2": "45",
+                    "totalDo1": 28,
+                    "totalCanDo1": 45,
+                    "totalDo2": 19,
+                    "totalCanDo2": 42
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "78",
+                    "score2": "65",
+                    "totalDo1": 143,
+                    "totalCanDo1": 183,
+                    "totalDo2": 41,
+                    "totalCanDo2": 63
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "14",
+                    "score2": "13",
+                    "totalDo1": 4,
+                    "totalCanDo1": 29,
+                    "totalDo2": 1,
+                    "totalCanDo2": 8
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "1.12",
+                    "score2": "0.7"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "6",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "16",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "73",
+                    "score2": "25",
+                    "totalDo1": 19,
+                    "totalCanDo1": 26,
+                    "totalDo2": 2,
+                    "totalCanDo2": 8
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "51",
+                    "score2": "37"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "6",
+                    "score2": "28"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "9",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "6",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "2.95",
+                    "score2": "1.43"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0.95",
+                    "score2": "0.43"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "1",
+                    "score2": "2"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "667145d10d8c0bfbf1d8a2a1",
+              "text": "Aston Villa 2-1 Chelsea (22/02/2025) [ID: 667145d10d8c0bfbf1d8a2a1]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "2.56",
+                    "score2": "2.12"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "52%",
+                    "score2": "48%"
+                  },
+                  {
+                    "title": "Tirs",
+                    "score1": "12",
+                    "score2": "15"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "6",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "3",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "3",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "3",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "2",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "10",
+                    "score2": "10"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "2",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "6",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "16",
+                    "score2": "15"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "1",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "15",
+                    "score2": "16"
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "1",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "14",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "buts de la tête",
+                    "score1": "33",
+                    "score2": "25"
+                  },
+                  {
+                    "title": "Passes",
+                    "score1": "87",
+                    "score2": "88",
+                    "totalDo1": 421,
+                    "totalCanDo1": 482,
+                    "totalDo2": 391,
+                    "totalCanDo2": 442
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "74",
+                    "score2": "78",
+                    "totalDo1": 93,
+                    "totalCanDo1": 125,
+                    "totalDo2": 76,
+                    "totalCanDo2": 98
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "23",
+                    "score2": "25",
+                    "totalDo1": 3,
+                    "totalCanDo1": 13,
+                    "totalDo2": 3,
+                    "totalCanDo2": 12
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "53",
+                    "score2": "44",
+                    "totalDo1": 9,
+                    "totalCanDo1": 17,
+                    "totalDo2": 7,
+                    "totalCanDo2": 16
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "17",
+                    "score2": "25"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "6",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Poteaux et barres transversales",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "8",
+                    "score2": "8"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "2",
+                    "score2": "1"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "667145d00d8c0bfbf1d8463d",
+              "text": "Chelsea 3-0 Aston Villa (01/12/2024) [ID: 667145d00d8c0bfbf1d8463d]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "stats": {
+                "full_match": [],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "3",
+                    "score2": "0"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "648ace8694fca712b4a72e49",
+              "text": "Aston Villa 2-2 Chelsea (27/04/2024) [ID: 648ace8694fca712b4a72e49]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": {
+                "full_match": [],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "2",
+                    "score2": "2"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "65b429f80d8c0bfbf1d0d598",
+              "text": "Aston Villa 1-3 Chelsea (07/02/2024) [ID: 65b429f80d8c0bfbf1d0d598]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": {
+                "full_match": [],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "1",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "1",
+                    "score2": "3"
+                  }
+                ]
+              },
+              "league": null
+            }
+          ],
+          "last_team1": [
+            {
+              "id": "6a3512cc5e99bd05c63e9975",
+              "text": "Manchester City 3-3 Chelsea (12/12/2026) [ID: 6a3512cc5e99bd05c63e9975]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/57060f6368da70fbdfff37cb4b0280a5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "3.11",
+                    "score2": "1.51"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "68%",
+                    "score2": "32%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "15",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "6",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "5",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "13",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "89",
+                    "score2": "78",
+                    "totalDo1": 609,
+                    "totalCanDo1": 686,
+                    "totalDo2": 256,
+                    "totalCanDo2": 328
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "2",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "3.18",
+                    "score2": "1.9"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "7",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "13",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "2",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "34",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "9",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "43",
+                    "score2": "22",
+                    "totalDo1": 15,
+                    "totalCanDo1": 35,
+                    "totalDo2": 11,
+                    "totalCanDo2": 51
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "73",
+                    "score2": "57",
+                    "totalDo1": 116,
+                    "totalCanDo1": 159,
+                    "totalDo2": 42,
+                    "totalCanDo2": 74
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "15",
+                    "score2": "14",
+                    "totalDo1": 3,
+                    "totalCanDo1": 20,
+                    "totalDo2": 1,
+                    "totalCanDo2": 7
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "1.31",
+                    "score2": "0.57"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "19",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "14",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "42",
+                    "score2": "50",
+                    "totalDo1": 8,
+                    "totalCanDo1": 19,
+                    "totalDo2": 11,
+                    "totalCanDo2": 22
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "52",
+                    "score2": "49"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "14",
+                    "score2": "26"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "9",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "0",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "1.9",
+                    "score2": "3.18"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "-1.1",
+                    "score2": "1.18"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "3",
+                    "score2": "2"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "3",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "3",
+                    "score2": "3"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512ca5e99bd05c63e9940",
+              "text": "Chelsea 3-0 Liverpool (05/12/2026) [ID: 6a3512ca5e99bd05c63e9940]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/d3916206204ffc91b0471ff9484066d6.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "2.77",
+                    "score2": "0.65"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "54%",
+                    "score2": "46%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "23",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "10",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "4",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "7",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "84",
+                    "score2": "81",
+                    "totalDo1": 416,
+                    "totalCanDo1": 494,
+                    "totalDo2": 343,
+                    "totalCanDo2": 426
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "4",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Cartons rouges",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "2.82",
+                    "score2": "0.07"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "7",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "6",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "17",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "6",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "48",
+                    "score2": "20"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "13",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "41",
+                    "score2": "50",
+                    "totalDo1": 21,
+                    "totalCanDo1": 51,
+                    "totalDo2": 34,
+                    "totalCanDo2": 68
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "74",
+                    "score2": "66",
+                    "totalDo1": 111,
+                    "totalCanDo1": 150,
+                    "totalDo2": 59,
+                    "totalCanDo2": 90
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "13",
+                    "score2": "56",
+                    "totalDo1": 2,
+                    "totalCanDo1": 15,
+                    "totalDo2": 5,
+                    "totalCanDo2": 9
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "1.2",
+                    "score2": "0.42"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "16",
+                    "score2": "15"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "13",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "35",
+                    "score2": "48",
+                    "totalDo1": 6,
+                    "totalCanDo1": 17,
+                    "totalDo2": 10,
+                    "totalCanDo2": 21
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "49",
+                    "score2": "57"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "8",
+                    "score2": "27"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "10",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "2",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "0.07",
+                    "score2": "2.82"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0.07",
+                    "score2": "-0.18"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "9",
+                    "score2": "11"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "3",
+                    "score2": "0"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c95e99bd05c63e9916",
+              "text": "Chelsea 2-1 Crystal Palace (02/12/2026) [ID: 6a3512c95e99bd05c63e9916]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2020.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "1.83",
+                    "score2": "1.18"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "73%",
+                    "score2": "27%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "24",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "10",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "5",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "12",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "86",
+                    "score2": "70",
+                    "totalDo1": 620,
+                    "totalCanDo1": 718,
+                    "totalDo2": 191,
+                    "totalCanDo2": 271
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "1",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "2.9",
+                    "score2": "1.1"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "7",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "7",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "14",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "10",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "45",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "1",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "12",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "40",
+                    "score2": "20",
+                    "totalDo1": 16,
+                    "totalCanDo1": 40,
+                    "totalDo2": 11,
+                    "totalCanDo2": 54
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "79",
+                    "score2": "46",
+                    "totalDo1": 198,
+                    "totalCanDo1": 252,
+                    "totalDo2": 28,
+                    "totalCanDo2": 61
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "32",
+                    "score2": "38",
+                    "totalDo1": 12,
+                    "totalCanDo1": 37,
+                    "totalDo2": 3,
+                    "totalCanDo2": 8
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "1.69",
+                    "score2": "0.37"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "22",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "4",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "53",
+                    "score2": "69",
+                    "totalDo1": 8,
+                    "totalCanDo1": 15,
+                    "totalDo2": 9,
+                    "totalCanDo2": 13
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "46",
+                    "score2": "29"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "11",
+                    "score2": "48"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "4",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "1",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "1.1",
+                    "score2": "2.9"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0.1",
+                    "score2": "0.9"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "4",
+                    "score2": "12"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "2",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "2",
+                    "score2": "1"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c75e99bd05c63e98fa",
+              "text": "Nottingham Forest 3-2 Chelsea (27/11/2026) [ID: 6a3512c75e99bd05c63e98fa]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/449f7ee435140e62e75fb7268da87d8e.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "1.36",
+                    "score2": "1.18"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "35%",
+                    "score2": "65%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "10",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "7",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "77",
+                    "score2": "87",
+                    "totalDo1": 250,
+                    "totalCanDo1": 324,
+                    "totalDo2": 518,
+                    "totalCanDo2": 598
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "2",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "2.69",
+                    "score2": "1.72"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "1",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "2",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "4",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "6",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "9",
+                    "score2": "16"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "11",
+                    "score2": "15"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "46",
+                    "score2": "42",
+                    "totalDo1": 27,
+                    "totalCanDo1": 59,
+                    "totalDo2": 25,
+                    "totalCanDo2": 60
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "62",
+                    "score2": "68",
+                    "totalDo1": 54,
+                    "totalCanDo1": 87,
+                    "totalDo2": 74,
+                    "totalCanDo2": 109
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "14",
+                    "score2": "24",
+                    "totalDo1": 1,
+                    "totalCanDo1": 7,
+                    "totalDo2": 4,
+                    "totalCanDo2": 17
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "0.53",
+                    "score2": "0.6"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "14",
+                    "score2": "19"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "15",
+                    "score2": "11"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "67",
+                    "score2": "53",
+                    "totalDo1": 14,
+                    "totalCanDo1": 21,
+                    "totalDo2": 8,
+                    "totalCanDo2": 15
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "49",
+                    "score2": "51"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "32",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "3",
+                    "score2": "11"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "1",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "1.72",
+                    "score2": "2.69"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "8",
+                    "score2": "4"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "3",
+                    "score2": "2"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c55e99bd05c63e98c5",
+              "text": "Chelsea 1-4 Leeds United (21/11/2026) [ID: 6a3512c55e99bd05c63e98c5]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/8dafff7a4bc7ae83eb47335fae1bd0e9.png\">",
+              "stats": null,
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c45e99bd05c63e98a9",
+              "text": "Sunderland 1-0 Chelsea (08/11/2026) [ID: 6a3512c45e99bd05c63e98a9]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2004.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "stats": null,
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c25e99bd05c63e9873",
+              "text": "Chelsea 2-0 Manchester United (31/10/2026) [ID: 6a3512c25e99bd05c63e9873]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1996.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "2.67",
+                    "score2": "1.17"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "58%",
+                    "score2": "42%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "19",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "10",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "4",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "8",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "88",
+                    "score2": "78",
+                    "totalDo1": 496,
+                    "totalCanDo1": 561,
+                    "totalDo2": 308,
+                    "totalCanDo2": 396
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "1",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Cartons rouges",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "2.48",
+                    "score2": "0.3"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "6",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "3",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "13",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "5",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "1",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "40",
+                    "score2": "21"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "3",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "20",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "42",
+                    "score2": "30",
+                    "totalDo1": 16,
+                    "totalCanDo1": 38,
+                    "totalDo2": 14,
+                    "totalCanDo2": 46
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "76",
+                    "score2": "72",
+                    "totalDo1": 104,
+                    "totalCanDo1": 137,
+                    "totalDo2": 68,
+                    "totalCanDo2": 94
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "36",
+                    "score2": "23",
+                    "totalDo1": 5,
+                    "totalCanDo1": 14,
+                    "totalDo2": 3,
+                    "totalCanDo2": 13
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "0.95",
+                    "score2": "0.7"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "15",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "8",
+                    "score2": "20"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "71",
+                    "score2": "68",
+                    "totalDo1": 15,
+                    "totalCanDo1": 21,
+                    "totalDo2": 15,
+                    "totalCanDo2": 22
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "56",
+                    "score2": "43"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "11",
+                    "score2": "18"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "16",
+                    "score2": "17"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "3",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "0.3",
+                    "score2": "2.48"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0.3",
+                    "score2": "0.48"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "4",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Poteaux et barres transversales",
+                    "score1": "1",
+                    "score2": "1"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "2",
+                    "score2": "0"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            }
+          ],
+          "last_team2": [
+            {
+              "id": "6a3512cc5e99bd05c63e9966",
+              "text": "Coventry City 0-6 Aston Villa (13/12/2026) [ID: 6a3512cc5e99bd05c63e9966]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2074.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "0.88",
+                    "score2": "3.38"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "54%",
+                    "score2": "46%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "14",
+                    "score2": "17"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "0",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "0",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "4",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "79",
+                    "score2": "75",
+                    "totalDo1": 330,
+                    "totalCanDo1": 420,
+                    "totalDo2": 283,
+                    "totalCanDo2": 379
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "0",
+                    "score2": "3.19"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "10",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "4",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "7",
+                    "score2": "11"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "7",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "25",
+                    "score2": "25"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "0",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "5",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "10",
+                    "score2": "11"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "36",
+                    "score2": "32",
+                    "totalDo1": 21,
+                    "totalCanDo1": 58,
+                    "totalDo2": 18,
+                    "totalCanDo2": 56
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "63",
+                    "score2": "59",
+                    "totalDo1": 66,
+                    "totalCanDo1": 105,
+                    "totalDo2": 54,
+                    "totalCanDo2": 92
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "14",
+                    "score2": "29",
+                    "totalDo1": 3,
+                    "totalCanDo1": 22,
+                    "totalDo2": 2,
+                    "totalCanDo2": 7
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "0.44",
+                    "score2": "2.26"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "19",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "11",
+                    "score2": "10"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "50",
+                    "score2": "65",
+                    "totalDo1": 7,
+                    "totalCanDo1": 14,
+                    "totalDo2": 11,
+                    "totalCanDo2": 17
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "46",
+                    "score2": "57"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "22",
+                    "score2": "40"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "13",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "3.68",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "3",
+                    "score2": "12"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "0",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "0",
+                    "score2": "6"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a93e1127762417de844e1c2",
+              "text": "Aston Villa 1-1 Paris Saint-Germain (08/12/2026) [ID: 6a93e1127762417de844e1c2]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/5280.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "1.82",
+                    "score2": "1.84"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "37%",
+                    "score2": "63%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "20",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "7",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "3",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "6",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "80",
+                    "score2": "87",
+                    "totalDo1": 271,
+                    "totalCanDo1": 340,
+                    "totalDo2": 517,
+                    "totalCanDo2": 591
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "1.47",
+                    "score2": "0.76"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "5",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "8",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "16",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "4",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "40",
+                    "score2": "23"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "4",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "10",
+                    "score2": "10"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "56",
+                    "score2": "60",
+                    "totalDo1": 29,
+                    "totalCanDo1": 52,
+                    "totalDo2": 29,
+                    "totalCanDo2": 48
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "74",
+                    "score2": "78",
+                    "totalDo1": 92,
+                    "totalCanDo1": 124,
+                    "totalDo2": 112,
+                    "totalCanDo2": 143
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "14",
+                    "score2": "8",
+                    "totalDo1": 2,
+                    "totalCanDo1": 14,
+                    "totalDo2": 1,
+                    "totalCanDo2": 12
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "0.8",
+                    "score2": "1.26"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "19",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "10",
+                    "score2": "10"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "67",
+                    "score2": "68",
+                    "totalDo1": 14,
+                    "totalCanDo1": 21,
+                    "totalDo2": 13,
+                    "totalCanDo2": 19
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "49",
+                    "score2": "45"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "10",
+                    "score2": "26"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "11",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "0",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "0.76",
+                    "score2": "1.48"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "-0.24",
+                    "score2": "0.48"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "7",
+                    "score2": "8"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "1",
+                    "score2": "1"
+                  }
+                ]
+              },
+              "league": "Ligue des champions de l'UEFA"
+            },
+            {
+              "id": "6a3512ca5e99bd05c63e993b",
+              "text": "Aston Villa 3-3 Crystal Palace (05/12/2026) [ID: 6a3512ca5e99bd05c63e993b]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2020.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "1.96",
+                    "score2": "0.62"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "68%",
+                    "score2": "32%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "22",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "7",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "2",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "12",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "88",
+                    "score2": "75",
+                    "totalDo1": 544,
+                    "totalCanDo1": 620,
+                    "totalDo2": 232,
+                    "totalCanDo2": 308
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "1",
+                    "score2": "5"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "1.95",
+                    "score2": "1.52"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "9",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "6",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "15",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "7",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "1",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "37",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "12",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "53",
+                    "score2": "27",
+                    "totalDo1": 19,
+                    "totalCanDo1": 36,
+                    "totalDo2": 17,
+                    "totalCanDo2": 62
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "82",
+                    "score2": "48",
+                    "totalDo1": 202,
+                    "totalCanDo1": 245,
+                    "totalDo2": 29,
+                    "totalCanDo2": 61
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "23",
+                    "score2": "25",
+                    "totalDo1": 7,
+                    "totalCanDo1": 30,
+                    "totalDo2": 1,
+                    "totalCanDo2": 4
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "1.35",
+                    "score2": "0.39"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "22",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "9",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "59",
+                    "score2": "50",
+                    "totalDo1": 10,
+                    "totalCanDo1": 17,
+                    "totalDo2": 10,
+                    "totalCanDo2": 20
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "47",
+                    "score2": "45"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "7",
+                    "score2": "38"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "2",
+                    "score2": "8"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "1",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "1.52",
+                    "score2": "1.95"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "2",
+                    "score2": "14"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "3",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "3",
+                    "score2": "3"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c95e99bd05c63e9910",
+              "text": "Aston Villa 2-1 Everton (02/12/2026) [ID: 6a3512c95e99bd05c63e9910]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1992.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "1.66",
+                    "score2": "2.06"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "56%",
+                    "score2": "44%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "14",
+                    "score2": "14"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "4",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "2",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "9",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "84",
+                    "score2": "82",
+                    "totalDo1": 396,
+                    "totalCanDo1": 473,
+                    "totalDo2": 293,
+                    "totalCanDo2": 357
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "3",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "1.48",
+                    "score2": "0.97"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "5",
+                    "score2": "7"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "5",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "10",
+                    "score2": "11"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "4",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "29",
+                    "score2": "21"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "1",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "9",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "41",
+                    "score2": "50",
+                    "totalDo1": 18,
+                    "totalCanDo1": 44,
+                    "totalDo2": 25,
+                    "totalCanDo2": 50
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "78",
+                    "score2": "75",
+                    "totalDo1": 123,
+                    "totalCanDo1": 158,
+                    "totalDo2": 76,
+                    "totalCanDo2": 101
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "9",
+                    "score2": "17",
+                    "totalDo1": 2,
+                    "totalCanDo1": 22,
+                    "totalDo2": 4,
+                    "totalCanDo2": 23
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "0.81",
+                    "score2": "1.17"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "16",
+                    "score2": "20"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "9",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "60",
+                    "score2": "72",
+                    "totalDo1": 12,
+                    "totalCanDo1": 20,
+                    "totalDo2": 13,
+                    "totalCanDo2": 18
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "53",
+                    "score2": "44"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "23",
+                    "score2": "43"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "8",
+                    "score2": "9"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "2",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "0.97",
+                    "score2": "1.48"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "7",
+                    "score2": "10"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "2",
+                    "score2": "1"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a3512c75e99bd05c63e98f7",
+              "text": "Ipswich Town 2-2 Aston Villa (28/11/2026) [ID: 6a3512c75e99bd05c63e98f7]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2050.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "stats": {
+                "full_match": [],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "2",
+                    "score2": "2"
+                  }
+                ]
+              },
+              "league": "Angleterre. Premier League"
+            },
+            {
+              "id": "6a93e10f7762417de844e168",
+              "text": "Galatasaray 1-0 Aston Villa (24/11/2026) [ID: 6a93e10f7762417de844e168]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/f60846a0ea6e7376568237bcdef7a707.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "stats": {
+                "full_match": [
+                  {
+                    "title": "Buts attendus (xG)",
+                    "score1": "0.49",
+                    "score2": "0.59"
+                  },
+                  {
+                    "title": "Possession",
+                    "score1": "45%",
+                    "score2": "55%"
+                  },
+                  {
+                    "title": "Total de tirs",
+                    "score1": "9",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs cadrés",
+                    "score1": "2",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Grosses occasions",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Corners",
+                    "score1": "5",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Passes décisives",
+                    "score1": "81",
+                    "score2": "87",
+                    "totalDo1": 290,
+                    "totalCanDo1": 357,
+                    "totalDo2": 387,
+                    "totalCanDo2": 445
+                  },
+                  {
+                    "title": "Cartons jaunes",
+                    "score1": "2",
+                    "score2": "4"
+                  },
+                  {
+                    "title": "Tirs cadrés attendus (xGOT)",
+                    "score1": "0.61",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Tirs non cadrés",
+                    "score1": "3",
+                    "score2": "3"
+                  },
+                  {
+                    "title": "Tirs contrés",
+                    "score1": "4",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "Tirs depuis la surface",
+                    "score1": "4",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Tirs depuis l'extérieur de la surface",
+                    "score1": "5",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Barre transversale ou poteau",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Buts de la tête",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Ballons touchés dans la surface adverse",
+                    "score1": "16",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Passes en profondeur réussies",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Hors-jeu",
+                    "score1": "1",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Coups francs",
+                    "score1": "12",
+                    "score2": "13"
+                  },
+                  {
+                    "title": "Passes longues",
+                    "score1": "45",
+                    "score2": "59",
+                    "totalDo1": 20,
+                    "totalCanDo1": 44,
+                    "totalDo2": 23,
+                    "totalCanDo2": 39
+                  },
+                  {
+                    "title": "Passes dans les 30 derniers mètres",
+                    "score1": "62",
+                    "score2": "65",
+                    "totalDo1": 62,
+                    "totalCanDo1": 100,
+                    "totalDo2": 58,
+                    "totalCanDo2": 89
+                  },
+                  {
+                    "title": "Centres",
+                    "score1": "33",
+                    "score2": "22",
+                    "totalDo1": 7,
+                    "totalCanDo1": 21,
+                    "totalDo2": 2,
+                    "totalCanDo2": 9
+                  },
+                  {
+                    "title": "Passes décisives attendues (xA)",
+                    "score1": "0.58",
+                    "score2": "0.94"
+                  },
+                  {
+                    "title": "Touches",
+                    "score1": "15",
+                    "score2": "18"
+                  },
+                  {
+                    "title": "Fautes",
+                    "score1": "13",
+                    "score2": "12"
+                  },
+                  {
+                    "title": "Tacles",
+                    "score1": "78",
+                    "score2": "64",
+                    "totalDo1": 18,
+                    "totalCanDo1": 23,
+                    "totalDo2": 7,
+                    "totalCanDo2": 11
+                  },
+                  {
+                    "title": "Duels gagnés",
+                    "score1": "52",
+                    "score2": "40"
+                  },
+                  {
+                    "title": "Dégagements",
+                    "score1": "12",
+                    "score2": "29"
+                  },
+                  {
+                    "title": "Interceptions",
+                    "score1": "10",
+                    "score2": "6"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "2"
+                  },
+                  {
+                    "title": "Erreurs menant à un tir",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Arrêts",
+                    "score1": "0",
+                    "score2": "1"
+                  },
+                  {
+                    "title": "xGOT contrés",
+                    "score1": "0",
+                    "score2": "0.61"
+                  },
+                  {
+                    "title": "Buts évités",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Dégagements aux six mètres",
+                    "score1": "3",
+                    "score2": "6"
+                  }
+                ],
+                "first_half": [],
+                "scores": [
+                  {
+                    "title": "1 Mi-temps",
+                    "score1": "0",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "2 Mi-temps",
+                    "score1": "1",
+                    "score2": "0"
+                  },
+                  {
+                    "title": "Résultat",
+                    "score1": "1",
+                    "score2": "0"
+                  }
+                ]
+              },
+              "league": "Ligue des champions de l'UEFA"
+            },
+            {
+              "id": "6a3512c55e99bd05c63e98c0",
+              "text": "Aston Villa 0-0 Sunderland (21/11/2026) [ID: 6a3512c55e99bd05c63e98c0]",
+              "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+              "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2004.png\">",
+              "stats": null,
+              "league": "Angleterre. Premier League"
+            }
+          ],
+          "next_team1": {
+            "id": "6a3512cf5e99bd05c63e99bd",
+            "text": "Coventry City vs Chelsea (27/12/2026) [ID: 6a3512cf5e99bd05c63e99bd]",
+            "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/2074.png\">",
+            "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png\">"
+          },
+          "next_team2": {
+            "id": "6a3512cf5e99bd05c63e99bb",
+            "text": "Aston Villa vs Leeds United (26/12/2026) [ID: 6a3512cf5e99bd05c63e99bb]",
+            "team1_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/1976.png\">",
+            "team2_logo": "<img src=\"https://vqpi9pfespngna.com/sfiles/logo_teams/8dafff7a4bc7ae83eb47335fae1bd0e9.png\">"
+          }
+        }
+      }
+    ]
   }
 ]
